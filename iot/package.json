@@ -1,0 +1,7 @@
+{
+  "name": "android-hybird-mutisys-iot-server",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  }
+}

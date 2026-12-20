@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Control Room Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="Control Room home">
+        <span class="brand-mark" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </span>
+        <span>Control Room</span>
+      </a>
+
+      <nav class="nav" aria-label="Main navigation">
+        <a class="nav-link active" href="#" aria-current="page">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 13h8V3H3v10Zm0 8h8v-6H3v6Zm10 0h8V11h-8v10Zm0-18v6h8V3h-8Z"/></svg>
+          <span>Overview</span>
+        </a>
+        <a class="nav-link" href="#">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2"/><circle cx="16" cy="12" r="2"/><circle cx="11" cy="18" r="2"/></svg>
+          <span>Devices</span>
+          <span class="nav-count">24</span>
+        </a>
+        <a class="nav-link" href="#">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V9m5 10V5m6 14v-7m5 7V3"/></svg>
+          <span>Analytics</span>
+        </a>
+        <a class="nav-link" href="#">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20Zm0-6v-4m0-4h.01"/></svg>
+          <span>Alerts</span>
+          <span class="alert-dot" aria-label="3 unread alerts"></span>
+        </a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <a class="nav-link" href="#">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.88l.06.06-1.42 1.42-.06-.06A1.7 1.7 0 0 0 16.44 18a1.7 1.7 0 0 0-1 .42V21h-2v-2.58A1.7 1.7 0 0 0 12.4 18a1.7 1.7 0 0 0-1.88.34l-.06.06-1.42-1.42.06-.06A1.7 1.7 0 0 0 9.44 15a1.7 1.7 0 0 0-.42-1H6.44v-2h2.58A1.7 1.7 0 0 0 9.44 11a1.7 1.7 0 0 0-.34-1.88l-.06-.06 1.42-1.42.06.06A1.7 1.7 0 0 0 12.4 8a1.7 1.7 0 0 0 1-.42V5h2v2.58A1.7 1.7 0 0 0 16.44 8a1.7 1.7 0 0 0 1.88-.34l.06-.06 1.42 1.42-.06.06A1.7 1.7 0 0 0 19.4 11a1.7 1.7 0 0 0 .42 1h2.58v2h-2.58A1.7 1.7 0 0 0 19.4 15Z"/></svg>
+          <span>Settings</span>
+        </a>
+        <div class="profile">
+          <div class="avatar">AM</div>
+          <div class="profile-copy">
+            <strong>Alex Morgan</strong>
+            <span>Administrator</span>
+          </div>
+          <button class="icon-button profile-menu" type="button" aria-label="Open profile menu">•••</button>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <button class="menu-button" id="menuButton" type="button" aria-label="Toggle navigation" aria-controls="sidebar" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+        <div>
+          <p class="eyebrow">Thursday, December 17</p>
+          <h1>Good morning, Alex</h1>
+        </div>
+        <div class="topbar-actions">
+          <label class="search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+            <input type="search" placeholder="Search devices..." aria-label="Search devices">
+          </label>
+          <button class="icon-button notification-button" type="button" aria-label="Notifications">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9ZM10 21h4"/></svg>
+            <span></span>
+          </button>
+        </div>
+      </header>
+
+      <section class="metrics" aria-label="System summary">
+        <article class="metric-card">
+          <div class="metric-top">
+            <span class="metric-icon blue">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
+            </span>
+            <span class="trend positive">+4.2%</span>
+          </div>
+          <p>Connected devices</p>
+          <div class="metric-value">24 <span>/ 28</span></div>
+        </article>
+        <article class="metric-card">
+          <div class="metric-top">
+            <span class="metric-icon green">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 8l7-5 7 5M5 16l7 5 7-5"/></svg>
+            </span>
+            <span class="trend positive">+2.8%</span>
+          </div>
+          <p>Energy usage</p>
+          <div class="metric-value">842 <span>kWh</span></div>
+        </article>
+        <article class="metric-card">
+          <div class="metric-top">
+            <span class="metric-icon amber">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 21h20L12 3Z"/><path d="M12 9v5m0 3h.01"/></svg>
+            </span>
+            <span class="trend warning">3 active</span>
+          </div>
+          <p>System alerts</p>
+          <div class="metric-value">3 <span>new</span></div>
+        </article>
+        <article class="metric-card">
+          <div class="metric-top">
+            <span class="metric-icon violet">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h4l2-6 4 12 2-6h4"/></svg>
+            </span>
+            <span class="trend positive">Healthy</span>
+          </div>
+          <p>Network status</p>
+          <div class="metric-value">99.9 <span>% uptime</span></div>
+        </article>
+      </section>
+
+      <section class="dashboard-grid">
+        <article class="panel energy-panel">
+          <div class="panel-header">
+            <div>
+              <p class="panel-kicker">System overview</p>
+              <h2>Energy consumption</h2>
+            </div>
+            <button class="period-button" type="button">Last 7 days <span>⌄</span></button>
+          </div>
+          <div class="chart-summary">
+            <strong>842 kWh</strong>
+            <span class="trend positive">↓ 12.4% vs last week</span>
+          </div>
+          <div class="chart" aria-label="Energy consumption chart" role="img">
+            <div class="y-axis"><span>120</span><span>90</span><span>60</span><span>30</span><span>0</span></div>
+            <div class="chart-area">
+              <div class="grid-line"></div><div class="grid-line"></div><div class="grid-line"></div><div class="grid-line"></div>
+              <svg class="line-chart" viewBox="0 0 700 240" preserveAspectRatio="none" aria-hidden="true">
+                <defs>
+                  <linearGradient id="areaFill" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#5b67f1" stop-opacity=".22"/>
+                    <stop offset="100%" stop-color="#5b67f1" stop-opacity="0"/>
+                  </linearGradient>
+                </defs>
+                <path class="area" d="M0 170 C70 150,90 130,130 145 S210 190,260 155 S330 80,390 105 S470 135,520 95 S620 45,700 65 L700 240 L0 240 Z"/>
+                <path class="data-line" d="M0 170 C70 150,90 130,130 145 S210 190,260 155 S330 80,390 105 S470 135,520 95 S620 45,700 65"/>
+                <circle cx="520" cy="95" r="6"/>
+              </svg>
+              <div class="chart-tooltip"><span>Friday</span><strong>96 kWh</strong></div>
+              <div class="x-axis"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="panel devices-panel">
+          <div class="panel-header">
+            <div>
+              <p class="panel-kicker">Live status</p>
+              <h2>Device distribution</h2>
+            </div>
+            <button class="icon-button more-button" type="button" aria-label="More options">•••</button>
+          </div>
+          <div class="donut-wrap">
+            <div class="donut" role="img" aria-label="18 devices online, 4 idle, 2 warning">
+              <div class="donut-center"><strong>24</strong><span>Total</span></div>
+            </div>
+          </div>
+          <div class="legend">
+            <div><span class="legend-dot online"></span><span>Online</span><strong>18</strong></div>
+            <div><span class="legend-dot idle"></span><span>Idle</span><strong>4</strong></div>
+            <div><span class="legend-dot warning"></span><span>Warning</span><strong>2</strong></div>
+          </div>
+        </article>
+
+        <article class="panel activity-panel">
+          <div class="panel-header">
+            <div>
+              <p class="panel-kicker">Monitoring</p>
+              <h2>Recent activity</h2>
+            </div>
+            <button class="text-button" type="button">View all</button>
+          </div>
+          <div class="activity-list">
+            <div class="activity-item">
+              <span class="activity-icon success">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>
+              </span>
+              <div><strong>Backup completed</strong><span>System backup • 2 minutes ago</span></div>
+              <span class="status-pill success">Success</span>
+            </div>
+            <div class="activity-item">
+              <span class="activity-icon blue">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8v4l3 2"/><circle cx="12" cy="12" r="9"/></svg>
+              </span>
+              <div><strong>Firmware update</strong><span>Lobby sensor • 18 minutes ago</span></div>
+              <span class="status-pill pending">Pending</span>
+            </div>
+            <div class="activity-item">
+              <span class="activity-icon alert">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 21h20L12 3Z"/><path d="M12 9v5m0 3h.01"/></svg>
+              </span>
+              <div><strong>High temperature</strong><span>Server room • 42 minutes ago</span></div>
+              <span class="status-pill warning">Warning</span>
+            </div>
+            <div class="activity-item">
+              <span class="activity-icon purple">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M12 4v16"/><circle cx="12" cy="12" r="9"/></svg>
+              </span>
+              <div><strong>New device added</strong><span>Entry camera • 1 hour ago</span></div>
+              <span class="status-pill info">New</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="panel environment-panel">
+          <div class="panel-header">
+            <div>
+              <p class="panel-kicker">Environmental</p>
+              <h2>Building conditions</h2>
+            </div>
+            <span class="live-status"><i></i> Live</span>
+          </div>
+          <div class="conditions">
+            <div class="condition">
+              <div class="condition-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v14m0 0a4 4 0 1 0 4-4"/><path d="M12 3a2 2 0 0 1 2 2v8.2a4 4 0 1 1-4 0V5a2 2 0 0 1 2-2Z"/></svg>
+              </div>
+              <div><span>Temperature</span><strong>21.8 °C</strong></div>
+              <span class="condition-state normal">Normal</span>
+            </div>
+            <div class="condition">
+              <div class="condition-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2S5 10 5 15a7 7 0 0 0 14 0c0-5-7-13-7-13Z"/><path d="M9 17a3 3 0 0 0 6 0"/></svg>
+              </div>
+              <div><span>Humidity</span><strong>48%</strong></div>
+              <span class="condition-state normal">Normal</span>
+            </div>
+            <div class="condition">
+              <div class="condition-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h2l2-5 4 10 3-8 2 3h5"/></svg>
+              </div>
+              <div><span>Air quality</span><strong>42 AQI</strong></div>
+              <span class="condition-state good">Good</span>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+{
+  "recommendations": [
+    "ritwickdey.LiveServer",
+    "esbenp.prettier-vscode",
+    "cweijan.vscode-mysql-client2",
+    "alexcvzz.vscode-sqlite"
+  ]
+}

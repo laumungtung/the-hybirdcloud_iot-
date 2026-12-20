@@ -1,0 +1,7 @@
+{
+  "name": "/workspaces/the-hyperlink-for-a-website_school-/android-hybird-mutisys-iot",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
